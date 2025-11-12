@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Bootstrap 5 example</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <script
+      type="application/javascript"
+      src="//cdn.rawgit.com/Alorel/console-log-html/master/console-log-html.min.js"
+    ></script>
+  </head>
+  <body>
+    <h1>TEST PAGE</h1>
+    <ul id="myULContainer"></div>
+    <script>
+      ConsoleLogHTML.connect(document.getElementById('myULContainer')); // Redirect log messages
+      // ConsoleLogHTML.disconnect(); // Stop redirecting
+    </script>
+    <script type="module" src="./src/index.js"></script>
+  </body>
+</html>
